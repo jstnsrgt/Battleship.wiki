@@ -1,0 +1,40 @@
+User Interface
+
+Splash Screen:
+When the game is first opened you are greeted with a splash screen to give the user a feel for what the game will. It also has a defined title to show what the game is.
+This screen has no other purpose and therefore the user can simple go to the next screen (the menu) but pushing any button on the keyboard.
+
+
+*insert image here*
+
+Menu:
+Next you are shown the main menu. This menu has 3 push button for the user to choose from. They are each labelled and very self-explanatory. 
+“New Game” will start the game. 
+“Options” will take you to the options menu. 
+“Exit” will close the program.
+
+
+*insert image here*
+
+Options:
+The options menu is also very basic and straight forward for the user to understand and use. You are given one slider and a four push buttons. 
+The slider is to vary the music, although there is also a button to completely turn the music on or off. When turned off the slider position will be set to zero, and when turned on the slider will be put to max.
+The last two buttons at the bottom are very self-explanatory. The “apply” button will return you to the main menu and set the next settings you have chosen. The “exit” button will return you to the main menu but not set any of the settings you have just changed.
+
+
+*insert image here*
+
+Main Game:
+When the game begins they will be shown this game screen. Your boats and your opponent’s boats will be automatically placed. When it is your turn to fire the “Fire” button will be red. To fire on a position click the square and the square will become highlighted and then clicking the fire button will confirm and fire on the position selected. 
+The backing will be blue to represent water. If you fire on a position and it is a miss, the block will go grey, if it it’s an enemy ship the block will go red. If you completely sink an enemy ship, the entire ship will be shown on the board. 
+At the top of the screen you will see an indicator for your and your opponent’s fleets. 
+
+
+*insert image here*
+
+High score:
+
+When the game is finished, a new screen will pop up showing your score and the high scores that have been gotten previously. 
+There will only be one button to click which I the “back” button and will return you to the main menu. 
+
+*insert image here*
