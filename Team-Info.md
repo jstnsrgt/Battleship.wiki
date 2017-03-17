@@ -1,21 +1,29 @@
-Welcome to Battleship Project!
+`<h1>Welcome to Battleship Project!</h1>
 
-Repository Owner:
-
+<h2>Repository Owner:</h2>
+<p>
 Justin Sargent
-https://github.com/jstnsrgt/Battleship
+<a href="https://github.com/jstnsrgt/Battleship">Github</a>
 user: jstnsrgt
+</p>
 
-Collaborators:
+<h2>Collaborators:</h2>
 
+<p>
 Josh Daniels
-https://github.com/Sorrowface
+<a href="https://github.com/Sorrowface">Github</a>
 user: Sorrowface
+</p>
 
+<p>
 Dale Ferri
-https://github.com/Fez15
+<a href="https://github.com/Fez15">Github</a>
 user: Fez15
+</p>
 
+<p>
 Peter Ruuska
-https://github.com/PPete90
+<a href="https://github.com/PPete90">Github</a>
 user: PPete90
+</p>
+`
