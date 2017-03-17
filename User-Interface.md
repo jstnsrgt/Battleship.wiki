@@ -4,7 +4,7 @@ When the game is first opened you are greeted with a splash screen to give the u
 This screen has no other purpose and therefore the user can simple go to the next screen (the menu) by pushing any button on the keyboard.
 
 
-*insert image here*
+*please refer to image bellow*
 
 ## Menu:
 
@@ -14,7 +14,7 @@ Next you are shown the main menu. This menu has 3 push buttons for the user to c
 “Exit” will close the program.
 
 
-*insert image here*
+*please refer to image bellow*
 
 ## Options:
 
@@ -23,7 +23,7 @@ The slider is to vary the music, although there is also a button to completely t
 The last two buttons at the bottom are very self-explanatory. The “apply” button will return you to the main menu and set the settings you have chosen. The “exit” button will return you to the main menu but not set any of the settings you have just changed.
 
 
-*insert image here*
+![](https://image.ibb.co/jhLTov/IMG_20170317_153557.jpg)
 
 ## Main Game:
 
@@ -32,11 +32,11 @@ The backing will be blue to represent water. If you fire on a position and it is
 At the top of the screen you will see an indicator for your and your opponent’s fleets to help the user keep track of the progress. 
 
 
-*insert image here*
+![](https://image.ibb.co/mubwaa/IMG_20170317_153606.jpg)
 
 ## High score:
 
 When the game is finished, a new screen will pop up showing your score and the high scores that have been gotten previously. 
 There will only be one button to click which I the “back” button and will return you to the main menu. 
 
-*insert image here*
+![](https://image.ibb.co/dSqNFa/IMG_20170317_153946.jpg)
