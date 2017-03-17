@@ -11,7 +11,7 @@ If a ship is destroyed an indicator on the side will show the player how many sh
 ## Rules for attacking
 When selecting a grid to attack, a player may only choose 1 tile per turn and it cannot be a tile they have previously attacked.
 
-
+![test](https://files.slack.com/files-pri/T0NALN63X-F4KLML4F5/img_20170317_153557.jpg)
 
 ## Ending a Game
 The game will end once either player has successfully eliminated all enemy ships.
