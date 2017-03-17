@@ -20,5 +20,6 @@ A target for square selection, bomb explosion for a hit, splash for a miss
 <h4>Audio Files</h4>
 <h5>An assortment of Audio for targeting, hitting and missing<br />
 Maybe a theme tune as well. Also Jasper Beardly from the Simpsons saying "You sunk my battleship"</h5>
+<img src="https://github.com/jstnsrgt/Battleship/blob/master/Jasper_Beardly.png"/>
 
 `
