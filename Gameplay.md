@@ -1,6 +1,5 @@
 ## Placing Ships
 When the player first starts the game they will be presented with an empty grid and a selection of ships. By taping on a particular ship the player will be able to rotate the ship and select the placement. Ships can be freely replaced until the user confirms they are happy with their selections.
-![test](https://files.slack.com/files-tmb/T0NALN63X-F4KLML4F5-2560a8d5ff/img_20170317_153557_720.jpg)
 
 ## Playing the game
 After ships have been placed, players will take it in turns of selecting a tile on the grid where they wish to attack. Based on the result of the attack a player will be presented with a message to notify them if they successfully hit another ship.  
