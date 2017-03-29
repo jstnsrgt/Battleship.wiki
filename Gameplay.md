@@ -13,3 +13,6 @@ When selecting a grid to attack, a player may only choose 1 tile per turn and it
 
 ## Ending a Game
 The game will end once either player has successfully eliminated all enemy ships.
+
+## Current Gameplay Issues
+When attempting to place the ships in the grid provided, your cursor is offset.
