@@ -16,3 +16,6 @@ The game will end once either player has successfully eliminated all enemy ships
 
 ## Current Gameplay Issues
 When attempting to place the ships in the grid provided, your cursor is offset.
+
+## Extension Ideas
+Adjusting the settings during the game.
