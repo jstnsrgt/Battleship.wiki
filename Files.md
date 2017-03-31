@@ -15,7 +15,7 @@ Shell script for running code project after building
 Output log of program compiling
 
 -"contributers.txt"
-List of current Github contributers
+List of original Github contributers
 
 Folders:
 
