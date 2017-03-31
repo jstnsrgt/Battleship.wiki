@@ -1,6 +1,7 @@
 '
 <b>File Descriptions</b>
-~\
+
+Battleships\
 
 -"build.sh"
 Shell script for building the code project
@@ -17,10 +18,19 @@ Output log of program compiling
 -"contributers.txt"
 List of original Github contributers
 
-Folders:
+Sub Folders:
 
 Resources\
-Folder contains all game resources including any animations, fonts, images, sounds, icons and highscore file
+Folder contains all game resources
+
+-"highscores.txt"
+stores the top players scores to display and update after game
+
+-"SwinGame.icns"
+SwinGame icon image for mac computers
+
+-SwinGame.ico
+SwinGame icon image for win/linux computers
 
 lib\
 Folder contains bulk of the SwinGame API which is used heavily in the implementation of the game
@@ -111,8 +121,8 @@ A tile is a slot on the SeaGrid object which tracks what fills it and whether it
 -"TileView.vb"
 Enum for tracking a tile's graphicical state
 
-
 <b>Unused files in repository</b>
+
 
 
 '
