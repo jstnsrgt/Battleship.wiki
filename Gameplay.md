@@ -18,4 +18,5 @@ The game will end once either player has successfully eliminated all enemy ships
 When attempting to place the ships in the grid provided, your cursor is offset.
 
 ## Extension Ideas
-Adjusting the settings during the game.
+Change the name of setting to better define what it represents. Maybe a title such as Difficulty.
+Allow the option to turn off the music. 
